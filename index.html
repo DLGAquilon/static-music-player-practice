@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Static Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="music-player">
+    
+    <div class="marquee-container">
+      <div class="marquee-content" id="scrolling-text">
+        </div>
+    </div>
+
+    <div class="album-art">
+      <img src="Images/Kahibulongan-Image.jpg" alt="Album Art" id="cover">
+    </div>
+
+    <div class="progress-container" id="progress-container">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="time">
+      <span id="current-time">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev" class="btn"><img src="buttons/Back.svg" alt="Previous"></button>
+      <button id="play" class="btn"><img src="buttons/Play.svg" alt="Play"></button>
+      <button id="next" class="btn"><img src="buttons/Forward.svg" alt="Next"></button>
+    </div>
+
+    <audio id="audio"></audio>
+  </div>
+
+  <script src="./js/music-player.js"></script>
+</body>
+</html>
